@@ -25,7 +25,7 @@ Examples:
 
 # Our Webserv Implementation
 
-`multipart`/`form-data`
+## LIMITED TO ONLY `multipart`/`form-data`
 - for large video files and images, designed to handle the entire form submission—files and text fields
 - there usually is a random generated boundary string
 `Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWgGfPeSL6zM`
