@@ -30,8 +30,13 @@ Examples:
 - there usually is a random generated boundary string
 `Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWgGfPeSL6zM`
 - seperates the file metadata/headers and its actual content
-Form Input Type,How it Appears in the Request Body,Number of Parts
-"File Upload (e.g., image.jpg)","A single part that contains its own mini-headers (Content-Disposition with filename, and Content-Type), followed by the raw binary data.",1 Part
+
+| Form Input Type | How it Appears in the Request Body | Number of Parts |
+| :--- | :--- | :--- |
+| **File Upload (e.g., `image.jpg`)** | A single part that contains its own mini-headers (`Content-Disposition` with `filename`, and `Content-Type`), followed by the raw binary data. | 1 Part |
+| **Text Field (e.g., `username`)** | A single part that contains a mini-header (`Content-Disposition` with `name`), followed by the text value. | 1 Part |
+| **Hidden Field (e.g., `csrf_token`)** | A single part with its header and value. | 1 Part |
+
 "Text Field (e.g., username)","A single part that contains a mini-header (Content-Disposition with name), followed by the text value.",1 Part
 "Hidden Field (e.g., csrf_token)",A single part with its header and value.,1 Part
 
